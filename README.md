@@ -1,4 +1,4 @@
-# 🔍 TruthScan - AI-Powered Misinformation Detection System
+# TruthScan - AI-Powered Misinformation Detection System
 
 ![TruthScan Banner](https://img.shields.io/badge/TruthScan-AI%20Detection-blue?style=for-the-badge)
 ![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)
@@ -388,7 +388,7 @@ GOOGLE_API_KEY=your_google_gemini_api_key
 HUGGINGFACE_API_TOKEN=your_huggingface_token
 TAVILY_API_KEY=your_tavily_api_key
 
-# Database (Optional - for production)
+# Database (for production)
 DATABASE_URL=postgresql://user:password@host:port/dbname
 
 # Security
